@@ -791,6 +791,13 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
       body.subpage:not(.with-stats) #workspace { padding-top:92px; }
     }
 
+    .release-note { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:8px 20px; flex:none; margin-bottom:12px; padding:12px 15px; border:1px solid var(--border-strong); border-radius:10px; background:var(--accent-soft); }
+    .release-note h2 { font-size:15px; line-height:1.5; }
+    .release-note .release-meta { margin-bottom:2px; color:var(--muted); font-size:11px; }
+    .release-note .release-copy { margin-top:3px; font-size:12px; line-height:1.6; }
+    .release-note a { color:var(--accent); text-underline-offset:3px; }
+    .release-note img { display:block; width:168px; max-width:100%; height:auto; }
+    @media (max-width:700px) { .release-note { grid-template-columns:minmax(0,1fr); } }
   </style>
 </head>
 <body>
@@ -854,6 +861,14 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
 
   <main id="workspace">
     <section class="content-panel active" id="featuredPanel" data-panel-id="featured">
+      <article class="release-note" id="release-note" aria-labelledby="release-title">
+        <div>
+          <p class="release-meta">学习记录 · <time datetime="2026-12-03">2026 年 12 月 3 日</time></p>
+          <h2 id="release-title">Within V12 网站发布</h2>
+          <p class="release-copy">这次我和 AI 一起把 Within V12 发布到 GitHub Pages。平时我在工作台写的笔记，只保存在自己的浏览器里。为了让大家都能看到这条记录，我把它写进首页，再把代码推送到 <a href="https://github.com/sia277/within-learning-tool">GitHub 仓库</a>，由 Pages 生成公开网页。</p>
+        </div>
+        <img src="./assets/publish-path.svg" alt="首页代码从 main 分支发布到 GitHub Pages" width="168" height="44">
+      </article>
       <div class="panel-head">
         <div><h2 class="panel-title">今日学习台</h2><p class="panel-subtitle">把今天最重要的事情做好，再向前一步。</p></div>
         <div class="panel-actions"><button class="btn primary" data-quick="task">+ 添加任务</button></div>
